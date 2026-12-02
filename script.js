@@ -1,1 +1,0 @@
-window.location.href = "../tela%20do%20calculo/index.html";
