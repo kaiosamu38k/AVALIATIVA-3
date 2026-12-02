@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #eaf3ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background-color: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+h1 {
+  text-align: center;
+  color: #1d4ed8;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.campo {
+  margin-bottom: 12px;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #1e293b;
+}
+
+.campo input {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.botoes {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#btnMedia { background-color: #2563eb; }
+#btnSituacao { background-color: #7c3aed; }
+#btnLimpar { background-color: #0f766e; }
+button:hover { opacity: 0.9; }
+
+.erro {
+  color: #dc2626;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 12px;
+}
+
+.resultado {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+.aprovado {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.reprovado {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.links {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.links a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
